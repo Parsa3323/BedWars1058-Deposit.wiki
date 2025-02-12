@@ -13,7 +13,7 @@ There is no Maven repository for this API yet. You must manually use the JAR fil
        <artifactId>deposit-api</artifactId>
        <version>VERSION</version>
        <scope>system</scope>
-       <systemPath>${project.basedir}/libs/deposit-api-<Version>.jar</systemPath>
+       <systemPath>${project.basedir}/libs/deposit-api-[Version].jar</systemPath>
    </dependency>
    ```
 
