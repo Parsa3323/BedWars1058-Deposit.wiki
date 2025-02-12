@@ -9,7 +9,7 @@ There is no Maven repository for this API yet. You must manually use the JAR fil
 2. **Add it as a dependency in `pom.xml`:**
    ```xml
    <dependency>
-       <groupId>com.andrei1058.bedwars</groupId>
+       <groupId>me.parsa</groupId>
        <artifactId>deposit-api</artifactId>
        <version>VERSION</version>
        <scope>system</scope>
