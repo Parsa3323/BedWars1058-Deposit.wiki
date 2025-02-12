@@ -10,5 +10,5 @@
             <version>VERSION</version>
             <scope>system</scope>
             <systemPath>${project.basedir}/libs/deposit-api-<Version>.jar</systemPath>
-        </dependency> ```
+        </dependency>
 Enjoy
