@@ -10,7 +10,7 @@ Before diving into the details, make sure you have the latest version of **BedWa
 
 Want to tweak the plugin settings to match your server's needs? Check out the **Config** page for details on modifying the configuration file:  
 
-➡️ **[[Config Documentation](https://github.com/Parsa3323/Bedwars1058-deposit/wiki/Config)](https://github.com/Parsa3323/Bedwars1058-deposit/wiki/Config)**  
+➡️ **[Config Documentation](https://github.com/Parsa3323/Bedwars1058-deposit/wiki/Config)](https://github.com/Parsa3323/Bedwars1058-deposit/wiki/Config)**  
 
 ## 🛠 API Usage  
 
