@@ -11,4 +11,11 @@
             <scope>system</scope>
             <systemPath>${project.basedir}/libs/deposit-api-<Version>.jar</systemPath>
         </dependency>
-Enjoy
+
+**Events:**
+
+ - PlayerDepositEvent
+
+**api:**
+```java
+DepositApi depositApi = Bukkit.getServicesManager().getRegistration(DepositApi.class).getProvider();
